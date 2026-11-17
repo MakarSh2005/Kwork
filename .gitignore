@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.sqlite*
+*.db
+logs/
+.aider*
+.env
+telegram.json
+telegram-token
+telegram-chat-id
+kwork-chrome/
